@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Adventure Recharged</string>
+    <string name="title_main">ADVENTURE: RECHARGED</string>
+    <string name="title_subtitle">12-ROOM ARCADE REALM</string>
+    <string name="play_arcade">PLAY ARCADE</string>
+    <string name="resume_arcade">RESUME QUEST</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="retry_quest">RETRY QUEST</string>
+    <string name="hud_score_label">SCORE</string>
+    <string name="hud_held_label">HELD RELIC</string>
+    <string name="hud_empty_slot">EMPTY</string>
+    <string name="hud_rooms_discovered">%1$d / 12 ROOMS</string>
+    <string name="action_dash">DASH</string>
+    <string name="action_use">USE</string>
+    <string name="action_drop">DROP</string>
+    <string name="fps_60">60 FPS</string>
+    <string name="fps_120">120 FPS</string>
+    <string name="victory_heading">CHALICE RESTORED!</string>
+    <string name="victory_subtitle">The Golden Castle shines across all twelve realms.</string>
+    <string name="gameover_heading">QUEST FALLEN</string>
+    <string name="gameover_subtitle">The dragons claimed the relic. Rise and strike again.</string>
+    <string name="cd_heart_full">Full heart</string>
+    <string name="cd_heart_empty">Empty heart</string>
+    <string name="cd_fps_toggle">Toggle 60 or 120 frames per second mode</string>
+    <string name="cd_world_map">Open 12-room realm map</string>
+    <string name="cd_pause_menu">Open pause and controls menu</string>
+    <string name="cd_dash_button">Dash with brief invulnerability</string>
+    <string name="cd_use_button">Use relic, parry, or emit sonar pulse</string>
+    <string name="cd_drop_button">Drop or toss held relic</string>
+</resources>

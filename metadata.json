@@ -1,0 +1,6 @@
+{
+  "name": "Adventure Recharged",
+  "description": "A modern illustrated 2D top-down arcade-adventure homage to Atari 2600 Adventure with a 12-room interconnected world, invisible maze sonar ripples, and crease-safe foldable controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
